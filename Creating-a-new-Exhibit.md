@@ -1,4 +1,4 @@
-### What is an Exhibit?
+## What is an Exhibit?
 
 Exhibits allow you to connect and contextualize Areas and Locations thematically. 
 
@@ -7,7 +7,7 @@ Let's say your current Project is about the city of Cadiz. You want users to be 
 You can create as many Exhibits as you want. 
 
 
-### Creating a new Exhibit
+## Creating a new Exhibit
 
 
 An Exhibit page is where you provide an introduction to the theme that you wish users to explore. To create this page, follow these steps:  
