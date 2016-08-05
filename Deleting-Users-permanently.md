@@ -9,5 +9,5 @@ Want to remove a user only from a specific project? Click [here](https://github.
 Related topics:
 
 - [Editing an existing User](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-User)
-- [Adding Users to a Project]
+- [Adding Users to a Project](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-Users-to-a-Project)
 
