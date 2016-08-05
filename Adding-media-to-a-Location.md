@@ -1,0 +1,11 @@
+In addition to a [thumbnail and header], each Location can contain other media. Additional media will be saved in each Location and in the [Media Library].  
+
+ 1. Select *Locations* from the menu on the left. 
+ 2. Click on the Location to which you want to add media and scroll down to the *Media* section.
+ 3. Select *Add Media* and follow the steps in the media editor. 
+ 4. When you're happy, click *Complete Details & Save Media*.
+
+
+ 
+* Note that you can save the Location's thumbnail to the Media Library by ticking the box in the image editor.
+ 
