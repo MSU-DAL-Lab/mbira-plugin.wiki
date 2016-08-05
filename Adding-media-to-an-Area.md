@@ -1,5 +1,5 @@
 
-In addition to a [thumbnail and header], each Area can contain other media. Additional media will be saved in the Area's page and in the [Media Library].
+In addition to a thumbnail and header, each Area can contain other media. Additional media will be saved in the Area's page and in the [Media Library](https://github.com/matrix-msu/mbira-plugin/wiki/What-is-the-Media-Library%3F).
 
 To add images to an existing Area, follow these steps:
  
