@@ -1,4 +1,4 @@
-In addition to a [thumbnail and header], each Location can contain other media. Additional media will be saved in each Location and in the [Media Library].  
+In addition to a [thumbnail and header], each Location can contain other media. Additional media will be saved in each Location and in the [Media Library](https://github.com/matrix-msu/mbira-plugin/wiki/What-is-the-Media-Library%3F).  
 
  1. Select *Locations* from the menu on the left. 
  2. Click on the Location to which you want to add media and scroll down to the *Media* section.
