@@ -7,6 +7,6 @@ To delete an Exploration from a project, follow these steps:
  2. Click on the exploration you want to delete and scroll down.
  3. Select *Delete Exploration*.
 
-[Create a new Exploration] to start over.
+Ready to start over? [Create a new Exploration](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Exploration)
 
-*Note that it's also possible to make changes to an existing Exploration as explained [here]. 
+*Note that it's also possible to make changes to an existing Exploration as explained [here](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Exploration). 
