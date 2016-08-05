@@ -7,7 +7,8 @@ To delete a Location from a project, follow these steps:
  2. Click on the relevant Location and scroll down.
  3. Select *Delete Location*.
 
-[Create a new location](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Location) to start over.
+Ready to start over? [Create a new location](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Location) 
+
 
 *Note that it's also possible to make changes to an existing Location as explained [here](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Location). 
   
