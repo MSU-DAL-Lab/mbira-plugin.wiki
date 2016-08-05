@@ -1,6 +1,6 @@
 ## What are Users?
 
-Users are registered participants who can add comments to a Project. Different [badges] help to recognize expertise among the Users of a Project.
+Users are registered participants who can add comments to a Project. Different [badges](https://github.com/matrix-msu/mbira-plugin/wiki/Assigning-badges-to-Users#what-are-badges) are useful for recognizing expertise among the Users of a Project.
 
 ## Creating a new User
 New users must be created before they can be added to a specific Project. To do this, follow these steps: 
