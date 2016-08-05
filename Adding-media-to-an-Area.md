@@ -3,7 +3,7 @@ In addition to a [thumbnail and header], each Area can contain other media. Addi
 
 To add images to an existing Area, follow these steps:
  
- 1. Select *Areas* from the menu on the lefthand side. 
+ 1. Select *Areas* from the menu on the left-hand side. 
  2. Click on the relevant Area and scroll down to the *Media* section.
  3. Select *Add Media* and follow the steps in the media editor. 
  4. When you're happy, click *Complete Details & Save Media*.
