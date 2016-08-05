@@ -1,3 +1,5 @@
+
+
 To make changes to an Exploration, follow these steps:
  
  1. Select *Explorations* from the menu on the left and click on the exploration that you want to edit.
