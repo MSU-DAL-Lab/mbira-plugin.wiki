@@ -6,9 +6,9 @@ Badges are used to recognize expertise and knowledge among the registered users 
 
 There are 4 possible types of users, identified with these badges:
 
-1. Project expert [add badge icon]
-2. Project personnel [add badge icon]
-3. Citizen expert [add badge icon]
+1. Project expert [[add badge icon]]
+2. Project personnel [[add badge icon]]
+3. Citizen expert [[add badge icon]]
 4. Non-expert citizen - no badge
 
 
@@ -21,6 +21,6 @@ Badges are assigned by project admins/personnel in the *Users* management sectio
 
 
  More info: 
-- [Creating a new User]
-- [Removing users from a Project] 
-- [Deleting users permanently.
+- [Creating a new User](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-Users-to-a-Project#creating-a-new-user)
+- [Removing a User from a Project](https://github.com/matrix-msu/mbira-plugin/wiki/Removing-a-User-from-a-Project)
+- [Deleting Users permanently](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-Users-permanently)
