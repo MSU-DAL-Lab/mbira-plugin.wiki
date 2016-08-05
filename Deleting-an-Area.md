@@ -8,7 +8,7 @@ Delete an existing Area by following these simple steps:
  2. Click to open the Area you want to delete and scroll down.
  3. Select *Delete Area*. 
 
-[Create a new Area] to start over.
+Ready to start over? [Create a new Area](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Area).
 
-*Note that it's also possible to make changes to an existing Area as explained [here]. 
+*Note that it's also possible to make changes to an existing Area as explained [here](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Area). 
 
