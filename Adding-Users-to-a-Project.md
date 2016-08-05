@@ -15,4 +15,4 @@ You can now add the user you just created to a specific Project:
  5. Add users by clicking on the 'plus' sign to the right of each name. To confirm that the user/s have been added correctly, select *To all users* on the Users page. 
 
 
- If you need to make changes, check out [How to edit Users] and [How to delete Users].
+If you need to make changes, check out [editing an existing User](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-User) and [Deleting Users permanently](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-Users-permanently).
