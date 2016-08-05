@@ -6,7 +6,10 @@
  3. Make any changes you want to the name, description, media, etc.
  4. When you're done, click "Save Area."
 
+Related topics:
 
+- [Adding media to an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Area)
+- [Deleting an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-an-Area0)
 
 
  
