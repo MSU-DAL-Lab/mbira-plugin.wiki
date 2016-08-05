@@ -11,9 +11,9 @@ Areas are polygons on the project's map. This allows you to include spaces such 
  5. Click *Save Area* and fill out the Area's content on the next page. When you're done, click "Save Area" again.
 
 More info:
-- [Need to make changes to an Area?]
-- [Adding media to an Area]
-- [Deleting an Area]
+- [Need to make changes to an Area?](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Area)
+- [Adding media to an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Area)
+- [Deleting an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-an-Area)
 
 
 
