@@ -5,8 +5,8 @@ Note that all the images in the Media Library must belong to an Area or Location
 
 More info:
 
-- [Adding media to an Area]
-- [Adding media to a Location]
+- [Adding media to an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Area)
+- [Adding media to a Location](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-a-Location)
 
 
 
