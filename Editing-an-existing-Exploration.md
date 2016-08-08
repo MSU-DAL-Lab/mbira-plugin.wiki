@@ -7,5 +7,8 @@ If you want to make changes to an existing Exploration's name, description, head
  3. Save your changes by clicking on *Save Exploration*.
 
 
- For more info on adding media to an exploration, click [here](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Exploration).
+ Related topics:
+- [Adding media to an Exploration](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Exploration).
+- [Deleting an Exploration](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-an-Exploration)
+
  
