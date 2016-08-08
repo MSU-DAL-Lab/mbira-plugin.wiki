@@ -8,4 +8,7 @@ In addition to a thumbnail and header, Locations can contain other media. Additi
 
  
 * Note that you can save the Location's thumbnail to the Media Library by ticking the box in the image editor.
+
+Related topics:
+- [Editing an existing Location](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Location)
  
