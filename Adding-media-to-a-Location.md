@@ -11,4 +11,5 @@ In addition to a thumbnail and header, Locations can contain other media. Additi
 
 Related topics:
 - [Editing an existing Location](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Location)
+- [Adding media to an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Area)
  
