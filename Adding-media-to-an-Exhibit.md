@@ -4,8 +4,8 @@ Since an Exhibit is a collection of Locations and Areas, any media such as photo
 Exhibits can have a thumbnail and a header, but these images will not be saved to the [Media Library](https://github.com/matrix-msu/mbira-plugin/wiki/What-is-the-Media-Library%3F).
 
 
-More info:
+Related topics:
 - [Adding media to an Area](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-an-Area)
 - [Adding media to a Location](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-a-Location)
+- [Editing an existing Exhibit](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Exhibit)
 
-[[NOTE: Will adding thumbnail as media be possible in Exhibit page?]]
