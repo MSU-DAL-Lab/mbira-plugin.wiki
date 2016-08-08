@@ -10,6 +10,10 @@ To add images to an existing Area, follow these steps:
 
 
 * Note that you can save the Area's thumbnail in the Media Library by ticking the *Also use original picture as media* box in the image editor.
+
+Related topics:
+- [Editing an existing Area](https://github.com/matrix-msu/mbira-plugin/wiki/Editing-an-existing-Area)
+- [Adding media to a Location](https://github.com/matrix-msu/mbira-plugin/wiki/Adding-media-to-a-Location)
  
 
 
