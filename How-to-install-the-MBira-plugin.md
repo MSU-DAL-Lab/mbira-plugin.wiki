@@ -21,4 +21,4 @@
  8. You should now be able to start using MBira.  
 
 
- Next step: [Create a new Project]
+ Next step: [Create a new Project](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Project)
