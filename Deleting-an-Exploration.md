@@ -1,4 +1,4 @@
-An existing Exploration doesn't really make sense? No problem! MBira allows you to delete locations **permanently**.
+An existing Exploration doesn't really make sense? No problem! MBira allows you to delete explorations **permanently**.
 
 To delete an Exploration from a project, follow these steps:
   
