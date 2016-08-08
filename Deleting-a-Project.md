@@ -9,5 +9,6 @@ Follow these steps to delete your current Project:
 Related topics:
 
 - [Creating a new Project](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Project)
+- [Deleting an Exhibit](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-an-Exhibit)
 
 
