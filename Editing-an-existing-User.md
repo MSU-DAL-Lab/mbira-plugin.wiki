@@ -6,5 +6,5 @@ To make changes to an existing user, follow these steps:
 
 
 Related info: 
-- [Removing users from a Project]
-- [Deleting users permanently]
+- [Removing users from a Project](https://github.com/matrix-msu/mbira-plugin/wiki/Removing-a-User-from-a-Project)
+- [Deleting users permanently](https://github.com/matrix-msu/mbira-plugin/wiki/Deleting-Users-permanently)
