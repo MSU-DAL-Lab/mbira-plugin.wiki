@@ -13,7 +13,8 @@
  
   mkdir -m 775 tmp/
 
-mkdir -m 775 media/
+  mkdir -m 775 media/
+
   mkdir -m 775 images/
 
  6. In your web browser, navigate to your Kora installation, log in with your admin account (which you created when you originally installed KORA).
