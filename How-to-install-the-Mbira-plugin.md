@@ -11,7 +11,7 @@
 
  5. Using a terminal application, log into the server where you installed KORA.  Navigate to the */mbira_plugin* that you created in step 3 and uploaded the plugin files into in step 4, and run the following commands to create the necessary folders for the plugin:
  
-` mkdir -m 775 tmp/   `
+ `mkdir -m 775 tmp/   `
  `mkdir -m 775 media/  `
  `mkdir -m 775 images/`
 
