@@ -1,24 +1,24 @@
 
-  Prior to installing MBira you'll need **Kora** installed and running.
+  Prior to installing MBira you'll need [KORA](http://kora.matrix.msu.edu/promo_index.php) installed and running.
 
- 1. Log in to the server where Kora is installed.
+ 1. FTP or SSH into the server where you've installed KORA.
 
- 2. In Kora, go to the *Plugins* folder.
+ 2. Navigate to the */plugins* folder
 
- 3. Within the *Plugins* folder, run the command svn co http://svn.matrix.msu.edu/svn/mbira_plugin
+ 3. Within the root of the */plugins* folder, create a subfolder called *mbira_plugin*
 
- 4. Log in with your svn credentials.
+ 4. Upload all of the mbira plugin files into that folder.
 
- 5. Run the following commands to create the necessary folders for the plugin:
+ 5. Using a terminal application, log into the server where you installed KORA.  Navigate to the */mbira_plugin* that you created in step 3 and uploaded the plugin files into in step 4, and run the following commands to create the necessary folders for the plugin:
  mkdir -m 775 tmp/   
  mkdir -m 775 media/  
  mkdir -m 775 images/
 
- 6. In your Kora installation, log in as (admin) or (koraadmin).
+ 6. In your web browser, navigate to your Kora installation, log in with your admin account (which you created when you originally installed KORA).
 
  7. On the menu on the left, you now see a *Plugin Settings* option. Click on it. You will see the option “Mbira Activate”. Click on *Activate* once and wait a few seconds. Be patient! Don’t click again. You will eventually see the *Deactivate* button. This means that the plugin was successfully installed and the Mbira menu should now be on the left-hand side.
 
- 8. You should now be able to start using MBira.  
+ 8. You should now be able to start using the Mbira authoring plugin.  
 
 
  Next step: [Create a new Project](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Project)
