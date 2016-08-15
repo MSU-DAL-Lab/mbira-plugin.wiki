@@ -25,6 +25,6 @@
 
  8. You should now be able to start using the Mbira authoring plugin.  
 
-We recommend that you install KORA in a subfolder of your domain `www.awesomedomain.com/kora` or `www.myincredibleheritageproject.org/admin`.  That way, your the mbira web template your mbira powered website) can be installed and accessible at the top level of the domain `www.myincredibleheritageproject.org.`
+We recommend that you install KORA in a subfolder of your domain `www.awesomedomain.com/kora` or `www.myincredibleheritageproject.org/admin`.  That way, your mbira web template (your mbira powered website) can be installed and accessible at the top level of the domain `www.myincredibleheritageproject.org.`
 
  Next step: [Create a new Project](https://github.com/matrix-msu/mbira-plugin/wiki/Creating-a-new-Project)
