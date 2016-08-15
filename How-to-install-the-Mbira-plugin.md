@@ -1,5 +1,7 @@
 
-  Prior to installing MBira you'll need [KORA](http://kora.matrix.msu.edu/promo_index.php) installed and running.
+
+  Prior to installing MBira you'll need [KORA](http://kora.matrix.msu.edu/promo_index.php) installed and running. If you need help with the installation process, contact your server administrator.
+
 
  1. FTP or SSH into the server where you've installed KORA.
 
