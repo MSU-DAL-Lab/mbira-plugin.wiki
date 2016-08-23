@@ -15,7 +15,7 @@
 
         git clone https://github.com/matrix-msu/mbira-plugin.git
 
- 6. Using a terminal application, log into the server where you installed KORA.  Navigate into the **mbira** folder that you created in step 5 and run the following commands to set the necessary permissions for the plugin:
+ 6. Using a terminal application, log into the server where you installed KORA.  Navigate into the **mbira-plugin** folder that you created in step 5 and run the following commands to set the necessary permissions for the plugin:
  
         chmod 775 tmp/
 
